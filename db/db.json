@@ -1,0 +1,99 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": "user_01",
+        "username": "alex_dev",
+        "profilePic": "https://randomuser.me/api/portraits/men/32.jpg"
+      },
+      "image": "https://picsum.photos/600/600?random=1",
+      "caption": "Building my Instagram clone with React 🚀",
+      "likes": 124,
+      "likedByUser": false,
+      "comments": [
+        {
+          "id": "comment_01",
+          "username": "code_girl",
+          "text": "This looks awesome!"
+        },
+        {
+          "id": "comment_02",
+          "username": "react_ninja",
+          "text": "Keep going 💪"
+        }
+      ],
+      "createdAt": "2025-01-10T14:32:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": "user_02",
+        "username": "sam_ui",
+        "profilePic": "https://randomuser.me/api/portraits/women/45.jpg"
+      },
+      "image": "https://picsum.photos/600/600?random=2",
+      "caption": "UI practice day ✨",
+      "likes": 89,
+      "likedByUser": true,
+      "comments": [],
+      "createdAt": "2025-01-11T09:15:00Z"
+    }
+  ],
+  "profile": [
+    {
+      "id": "user_01",
+      "username": "alex_dev",
+      "profilePic": "https://randomuser.me/api/portraits/men/32.jpg"
+    }
+  ],
+  "suggetions": [
+    {
+      "id": "1",
+      "username": "alex_dev",
+      "profilePic": "https://randomuser.me/api/portraits/men/32.jpg"
+    },
+    {
+      "id": "2",
+      "username": "sett_oo",
+      "profilePic": "https://randomuser.me/api/portraits/women/45.jpg"
+    },
+    {
+      "id": "3",
+      "username": "arun_dooo",
+      "profilePic": "https://randomuser.me/api/portraits/women/45.jpg"
+    },
+    {
+      "id": "4",
+      "username": "kumar_655",
+      "profilePic": "https://randomuser.me/api/portraits/women/45.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "id": "user_03",
+        "username": "alex_dev",
+        "profilePic": "https://randomuser.me/api/portraits/men/32.jpg"
+      },
+      "image": "https://picsum.photos/600/600?random=1"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": "user_04",
+        "username": "sam_ui",
+        "profilePic": "https://randomuser.me/api/portraits/women/45.jpg"
+      },
+      "image": "https://picsum.photos/600/600?random=2"
+    }
+  ],
+  "followers": [
+    {
+      "id": "1",
+      "username": "sam_ui",
+      "profilePic": "https://randomuser.me/api/portraits/women/45.jpg"
+    }
+  ]
+}
